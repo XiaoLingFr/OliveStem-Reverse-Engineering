@@ -1,0 +1,1 @@
+shell code is typically assembly files. Since im on macos i cannot confirm if my shellcode is correct lmao
